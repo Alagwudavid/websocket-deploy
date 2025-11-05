@@ -1,0 +1,5 @@
+# WebSocket Deploy Directory
+node_modules/
+*.log
+.env
+.DS_Store

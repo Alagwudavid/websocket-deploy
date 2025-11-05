@@ -1,0 +1,20 @@
+{
+  "name": "bitroot-websocket-server",
+  "version": "1.0.0",
+  "description": "WebSocket notification server for Bitroot",
+  "main": "websocket-server.js",
+  "scripts": {
+    "start": "node websocket-server.js",
+    "dev": "node websocket-server.js"
+  },
+  "keywords": ["websocket", "notifications", "realtime"],
+  "author": "Bitroot",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
